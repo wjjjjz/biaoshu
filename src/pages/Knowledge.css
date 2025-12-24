@@ -1,0 +1,260 @@
+.knowledge {
+  height: calc(100vh - 120px);
+}
+
+.knowledge-layout {
+  display: flex;
+  gap: 24px;
+  height: 100%;
+}
+
+.knowledge-sidebar {
+  width: 280px;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(124, 77, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  margin-bottom: 20px;
+}
+
+.sidebar-title {
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.help-btn {
+  background: transparent;
+  border: none;
+  color: #7c4dff;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-box-sidebar {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box-sidebar .search-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+}
+
+.add-btn {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #7c4dff 0%, #9575ff 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-btn:hover {
+  transform: scale(1.05);
+}
+
+.folders-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.folder-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 8px;
+}
+
+.folder-item:hover {
+  background: rgba(124, 77, 255, 0.05);
+}
+
+.folder-item.active {
+  background: rgba(124, 77, 255, 0.1);
+}
+
+.folder-icon {
+  font-size: 20px;
+}
+
+.folder-info {
+  flex: 1;
+}
+
+.folder-name {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.folder-size {
+  font-size: 12px;
+  color: #999;
+}
+
+.storage-info {
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.storage-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.help-icon {
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.storage-bar {
+  height: 6px;
+  background: #f0f0f0;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.storage-used {
+  height: 100%;
+  background: linear-gradient(135deg, #7c4dff 0%, #9575ff 100%);
+  transition: width 0.3s;
+}
+
+.storage-text {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+}
+
+.knowledge-main {
+  flex: 1;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(124, 77, 255, 0.1);
+  overflow-y: auto;
+}
+
+.main-header {
+  margin-bottom: 24px;
+}
+
+.main-title {
+  font-size: 24px;
+  color: #333;
+  font-weight: 600;
+}
+
+.upload-section {
+  margin-bottom: 32px;
+}
+
+.upload-card {
+  background: linear-gradient(135deg, rgba(124, 77, 255, 0.05) 0%, rgba(149, 117, 255, 0.05) 100%);
+  border: 2px dashed rgba(124, 77, 255, 0.3);
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.upload-title {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.upload-desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.file-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.upload-btn {
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #7c4dff 0%, #9575ff 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(124, 77, 255, 0.3);
+}
+
+.files-section {
+}
+
+.files-header {
+  margin-bottom: 16px;
+}
+
+.files-tabs {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1fr 1fr;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+}
+
